@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de productos</title>
+</head>
+<body>
+
+    <h1>Catálogo de productos</h1>
+
+    <!-- Formulario para agregar productos -->
+    <h2>Agregar producto</h2>
+
+    <form id="formulario">
+        <input id="nombre" type="text"
+            placeholder="Nombre del producto" required>
+
+        <input id="precio" type="number"
+            placeholder="Precio" min="0" step="any" required>
+
+        <input id="categoria" type="text"
+            placeholder="Categoría" required>
+
+        <button type="submit">Agregar producto</button>
+    </form>
+
+    <hr>
+
+    <!-- Buscador de productos -->
+    <h2>Buscar productos</h2>
+
+    <form id="buscar-form">
+        <input id="buscar-nombre" type="text"
+            placeholder="Buscar por nombre">
+
+        <button type="submit">Buscar</button>
+        <button type="button" id="mostrar-todos">
+            Mostrar todos
+        </button>
+    </form>
+
+    <hr>
+
+    <!-- Lista de productos -->
+    <h2>Lista de productos</h2>
+
+    <ul id="lista"></ul>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
